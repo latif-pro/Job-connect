@@ -85,6 +85,19 @@ def dashboard():
 def logout():
     session.clear()
     return redirect('/')
+    @app.route("/salon")
+def salon():
+    return STYLE + """
+    <div class=card>
+    <h1>💇‍♀️ Glow Beauty Salon</h1>
+    <p>Kampala | Open Mon-Sat 8am-9pm</p>
+    <h2>Services</h2>
+    <p>Braids - 30,000 UGX</p>
+    <p>Makeup - 50,000 UGX</p>
+    <p>Nails - 20,000 UGX</p>
+    <a href="https://wa.me/256700000000"><button>Book on WhatsApp</button></a>
+    </div>
+    """
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
