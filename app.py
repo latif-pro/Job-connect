@@ -5,7 +5,7 @@ users = {}
 STYLE = """<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body{background:black;color:white;font-family:Arial;text-align:center;padding:25px;margin:0}
-h1{font-size:34px;color: gold}
+h1{font-size:34px;color:gold}
 p{font-size:19px}
 button{background:green;color:white;padding:16px 30px;border:0;border-radius:10px;font-size:20px;margin:8px;width:85%;max-width:340px}
 input,select{padding:16px;width:85%;max-width:340px;margin:10px;border-radius:10px;font-size:18px;box-sizing:border-box}
