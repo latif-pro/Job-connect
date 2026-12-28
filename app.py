@@ -11,6 +11,9 @@ button{background:green;color:white;padding:16px 30px;border:0;border-radius:10p
 input,select{padding:16px;width:85%;max-width:340px;margin:10px;border-radius:10px;font-size:18px;box-sizing:border-box}
 a{color:lightgreen}
 </style>"""
+@app.route('/')
+def home():
+    return STYLE+"""
     <h1>WELCOME TO THE SOURCE OF MONEY</h1>
     <p>By latif kayanja|0754118651</p>
     <p>This is where job seekers join for free</p>
@@ -18,9 +21,6 @@ a{color:lightgreen}
     <a href="/register"><button>Register</button></a>
     <a href="/login"><button>Login</button></a>
     """
-@app.route('/')
-def home():
-    return STYLE + """
 @app.route('/register', methods=['GET','POST'])
 def register():
     if request.method == 'POST':
