@@ -18,7 +18,9 @@ a{color:lightgreen}
     <a href="/register"><button>Register</button></a>
     <a href="/login"><button>Login</button></a>
     """
-
+@app.route('/')
+def home():
+    return STYLE + """
 @app.route('/register', methods=['GET','POST'])
 def register():
     if request.method == 'POST':
