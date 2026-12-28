@@ -2,17 +2,15 @@ from flask import Flask, request, redirect, session
 app = Flask(__name__)
 app.secret_key = "jobconnect123"
 users = {}
-
-STYLE = """<style>
-body{background:black;color:white;font-family:Arial;text-align:center;padding:40px}
-button{background:green;color:white;padding:12px 25px;border:0;border-radius:8px;font-size:18px;margin:5px}
-input,select{padding:12px;width:85%;max-width:320px;margin:8px;border-radius:8px;font-size:16px}
+STYLE = """<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{background:black;color:white;font-family:Arial;text-align:center;padding:25px;margin:0}
+h1{font-size:34px}
+p{font-size:19px}
+button{background:green;color:white;padding:16px 30px;border:0;border-radius:10px;font-size:20px;margin:8px;width:85%;max-width:340px}
+input,select{padding:16px;width:85%;max-width:340px;margin:10px;border-radius:10px;font-size:18px;box-sizing:border-box}
 a{color:lightgreen}
 </style>"""
-
-@app.route('/')
-def home():
-    return STYLE + """
     <h1>WELCOME TO THE SOURCE OF MONEY</h1>
     <p>By latif kayanja|0754118651</p>
     <p>This is where job seekers join for free</p>
